@@ -56,9 +56,13 @@ body{
     width: 100%;
     height: 50px;
     border-radius: 5px;
-    border:1px solid rgba(0, 0, 0, 0.473);
-    padding-left: 38px;
+    border:1px solid rgba(0, 0, 0, 0.527);
+    padding-left: 45px;
     font-size: 20px;
+}
+.lhs .matno input[type="text"]:focus{
+    outline: none;
+    border-color: #2828299f;
 }
 .matno i{
     position: absolute;
@@ -80,9 +84,14 @@ body{
     height: 50px;
     border-radius: 5px;
     border:1px solid rgba(0, 0, 0, 0.473);
-    padding-left: 38px;
+    padding-left: 45px;
     font-size: 20px;
 }
+.lhs .password input[type="password"]:focus{
+    outline: none;
+    border-color: #2828299f;
+}
+
 .password i{
     position: absolute;
     left: 12px;
@@ -235,9 +244,8 @@ body{
     pointer-events: none;
 }
 .home button:hover{
-    background-color: #f5f7f8;
+    background-color: #0707073a;
     border:1px solid #1e4a75;
-    color: #1e4a75;
-
+    color: #f7f8f8;
 }
 
